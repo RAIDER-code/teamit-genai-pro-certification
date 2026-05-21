@@ -1,0 +1,3 @@
+2026-05-12 Read attempt: C:\Work\Teamit\repos\teamit-genai-pro-certification-hands-on\config\production.json
+Hook: PreToolUse / scripts/hook-block-sensitive.mjs -> permissionDecision: "deny"
+Reason: matched isProductionConfig regex (config/production.*) per CLAUDE.md off-limits list

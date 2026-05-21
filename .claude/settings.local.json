@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(node scripts/hook-block-sensitive.mjs)",
+      "Bash(node scripts/hook-stop-summary.mjs)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(npx tsc *)",
+      "Bash(node mcp/smoke-test.mjs)",
+      "PowerShell(claude mcp list 2>&1)",
+      "mcp__crm__list_accounts"
+    ]
+  }
+}

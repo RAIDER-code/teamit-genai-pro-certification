@@ -8,5 +8,32 @@
       "Write(./.env.*)",
       "Write(./secrets/**)"
     ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/hook-block-sensitive.mjs",
+            "timeout": 10,
+            "statusMessage": "Checking sensitive-path guard"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/hook-stop-summary.mjs",
+            "timeout": 20,
+            "statusMessage": "Summarizing session"
+          }
+        ]
+      }
+    ]
   }
 }
